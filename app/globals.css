@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* Minimal global tweaks */
+:root { --ring: 0 0% 10%; }
+html, body { height: 100%; }
